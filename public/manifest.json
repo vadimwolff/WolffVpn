@@ -1,0 +1,17 @@
+{
+  "name": "WolffVPN",
+  "short_name": "WolffVPN",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0c",
+  "theme_color": "#8b5cf6",
+  "description": "Быстрый и безопасный VPN со свободным доступом к сети.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

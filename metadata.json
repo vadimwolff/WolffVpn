@@ -1,0 +1,6 @@
+{
+  "name": "WolffVPN",
+  "description": "Бесплатный безлимитный VPN-сервис с красивым дизайном, работающий в РФ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
